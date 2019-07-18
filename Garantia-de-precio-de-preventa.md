@@ -12,7 +12,7 @@ Oferta del Día  	Mex$102.77
 Descuento Prime 	Mex$46.81
 EB Garantía preventa 	Mex$0.00
 
-En cuanto al pedido 702-0590980-7645841 se cobrara de la siguiente manera.
+En cuanto al pedido (__________________________)se cobrara de la siguiente manera.
 
 Subtotal:Mex$515.41
 Total de promociones aplicadas:	Mex$-128.95
@@ -33,7 +33,5 @@ https://amzn.to/2YYToFs
 Eli, quedamos a tu entera disposición en caso que tengas alguna consulta adicional para enviarnos.
 
 Gracias por ser parte de la gran familia de Amazon.
-
-¡Te deseo un feliz día!
 
 Saludos cordiales, 
