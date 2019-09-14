@@ -12,6 +12,6 @@ You can view your balance and activity here:
 https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=702-0948961-1118624
 https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=702-8590530-5628263
 
-For this time we reply in English but if you have other inquiry for amazon.com.mx please reach us only in Spanish to continue helping you.
+For this time we reply in English but I will need you help if you have other inquiry for amazon.com.mx please reach us only in Spanish to continue helping you.
 
 We look forward to seeing you again soon.
