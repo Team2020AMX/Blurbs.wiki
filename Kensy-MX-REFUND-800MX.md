@@ -4,7 +4,7 @@ Te saluda Kensy, el representante de servicio al cliente de Amazon México que e
 
 Primero que todo te agradezco que me estes dando la oportunidad de continuar asistiendote con la devolucion que realizaste.
 
-Dejame comentarte que se te reembolso por la cantidad de $210 MX por el articulo 1 x Ownsig 500g x 0.01g gram Digital de Bolsillo joyería de la Escala de Peso de Alta precisión Escalas balanza electrónica  que llego el día 11 de septiembre por el pedido# 701-3766712-4754641. 
+Dejame comentarte que se te reembolso por la cantidad de $210 MX por el articulo 1 x Ownsig 500g x 0.01g gram Digital de Bolsillo joyería de la Escala de Peso de Alta precisión Escalas balanza electrónica  que llego el día 11 de septiembre por el pedido#  
 
 El unico que todavia tenemos pendiente de reembolsar es el 1 x Cross101 Adjustable Camouflage Weighted Vest with Shoulder Pads, 20 LB ( Mex$800.14 ) la razon es porque son dos articulos y etiquetas diferentes que no van para un mismo centro de devolucion. 
 
@@ -14,7 +14,7 @@ Es por ello que te indicaba que la fecha de reembolso se estaria aplicando el di
 
 A continuacion tambien te brindo un enlace con el cual ese dia 18 de septiembre tu tambien puedes revisar el reembolso. 
 
-https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=701-3766712-4754641
+https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=
 
 Al igual agradecemos tu preferencia con nosotros y valoramos mucho el  tiempo que te tomaste al escribirnos.
 
