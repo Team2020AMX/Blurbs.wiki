@@ -16,7 +16,7 @@ https://amzn.to/2j1j2J1
 
 Una vez procesado, podrás ver la solicitud de reembolso aquí:
 
-https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=702-2665028-1965051
+https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=
 
 Al igual agradecemos tu preferencia con nosotros y valoramos mucho tu tiempo que te tomastes al escribirnos.
 
