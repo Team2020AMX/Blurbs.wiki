@@ -4,7 +4,7 @@ Muy buenas noches, mi nombre es Manuel de Amazon México,un placer atender tu co
 
 Primero que nada te ofrezco una disculpa por la situación que se presento con el cargo de la suscripcion de amazon prime, ya que nos comentas que a pesar de haberlo cancelado todavia te seguimos cobrando. Creeme que entiendo tu frustracion y molestia pero  yo ahorita me tomo el compromiso de investigar ese cargo. 
 
-Luis me he tomado el tiempo de investigar en tu cuenta todos los detalles en referencia al cargo de amazon prime y puedo ver que en esta cuenta el ultimo cargo que nosotros te realizamos fue por el pedido D01-4431471-1296263 la cantidad de Mex$899 el dia 4 de octubre del 2018 con tu tarjeta MasterCard y que fue cancelado el dia 10 de Octubre del 2018 y mismo dia solicitado el reembolso de Mex$899.00. 
+Luis me he tomado el tiempo de investigar en tu cuenta todos los detalles en referencia al cargo de amazon prime y puedo ver que en esta cuenta el ultimo cargo que nosotros te realizamos fue por el pedido # la cantidad de Mex$899 el dia 4 de octubre del 2018 con tu tarjeta MasterCard y que fue cancelado el dia 10 de Octubre del 2018 y mismo dia solicitado el reembolso de Mex$899.00. 
 
 Debido a ello la mejor opcion que te puedo proveer para encontrar el cargo que nos estas mencionando es que porfavor realizes el siguiente proceso. 
 
