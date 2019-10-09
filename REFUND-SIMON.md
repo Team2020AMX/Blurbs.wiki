@@ -4,18 +4,18 @@ Te saluda Simón, Agente del Departamento Especializado servicio al cliente de A
 
 Diana, comprendo que nos contactas acerca de tu pedido que aun no recibiste y deseas un reembolso, me disculpo por los inconvenienes presentando con tu pedido y con mucho gusto te ayudare a solventar este inconveniente.
 
-Diana te comento que me he tomado el compromiso de revisar bien a fondo los detalles de tu pedido#702-7883196-2013038  que fue enviado con DHL en el cual nos aparece que el pedido fue entregado el dia 19 de septiembre en la dirección que seleccionaste y que fue recibido por Diana Vasquez.
+Diana te comento que me he tomado el compromiso de revisar bien a fondo los detalles de tu pedido#  que fue enviado con DHL en el cual nos aparece que el pedido fue entregado el dia 19 de septiembre en la dirección que seleccionaste y que fue recibido por Diana Vasquez.
 
 Debido a que nos comentas que no lo recibiste me he tomado el compromiso de realizar un reembolso  del valor total de tu articulo en su totalidad.
 
 Te detallo los datos del mismo:
-ID del pedido: 702-7883196-2013038
+ID del pedido: 
 Total del reembolso: Mex$1904.21
 Fecha de emisión del reembolso: martes 8 de octubre de 2019 03:49 AM
 
 Podrás ver la solicitud de reembolso aquí:
 
-https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=702-7883196-2013038
+https://www.amazon.com.mx/gp/css/summary/edit.html?orderID=
 
 El reembolso será emitido al método de pago usado en la compra original y lo verás en tu estado de cuenta en los próximos 15 días naturales.
 
