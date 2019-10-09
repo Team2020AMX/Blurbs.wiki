@@ -23,6 +23,4 @@ Puedes revisar el reembolso desde "Mi cuenta" en Amazon.com.mx, en la esquina su
 En seguida, haz clic en "Mis pedidos".
 Los reembolsos completos aparecerán en la parte inferior del resumen del pedido.
 
-Espero que esta resolución sea favorable para ti y esperamos que comprendas y entiendas la situación.
-
 Ha sido un verdadero placer poner mis servicios a tu disposición. Espero haberte brindado toda la información que necesitas.​​
