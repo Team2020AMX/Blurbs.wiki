@@ -1,0 +1,7 @@
+Entiendo que nos contactas debido a que intentaste comprar con nosotros y toda la experiencia fue completamente decepcionante, primero que todo déjame ofrecerte una disculpa ya que en definitiva no es el tipo de experiencia que deseamos que tengas con nosotros.
+
+Jorge te comento que nuestra misión es ofrecer un servicio de Calidad y seguro a nuestros cliente, entiendo que no quieras volver a comprar con nosotros por la mala experiencia que tuviste, pero investigando a fondo en tu cuenta encontré que el pago fue declinado debido a que los datos de tu cuenta bancaria que se encuentran en la cuenta no coinciden con los datos que se encuentran en tu banco. Por tu seguridad y la de tu cuenta el banco omite el dato exacto que no concuerda y por el que se declina el pago y así evitar cualquier tipo de robo o fraude que se pueda dar con tu método de pago.
+
+Jorge, Lamentamos que no desees volver a comprar con nosotros, esperamos que un futuro próximo puedas darnos otro oportunidad y que tu experiencia sea placentera con nosotros.
+
+Quiero que sepas de qué nos sentimos privilegiados de tener clientes como tú, nuestra mayor misión es de qué te lleves la mejor experiencia comprando con nosotros, siempre estaremos encantados de poder asistirte.
