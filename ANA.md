@@ -27,7 +27,7 @@ NO TIENES GARANTÍAS REGISTRADAS AÚN
 
 *Captura el código único que recibiste por correo electrónico a través de Amazon:
 
-*Ingresa este codigo que brindo el vendedor( AZ-TVE02-017-301019-1N4 )
+*Ingresa este codigo que brindo el vendedor( -------------------------- )
 
 *Cuando lo ingreses tienes que seleccionar (ENCUENTRA MI PLAN)
 
