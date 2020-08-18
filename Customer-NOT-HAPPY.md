@@ -16,7 +16,7 @@ Informacion de contacto: chat en línea en www.cloe.com.mx, llama al teléfono 0
 
 El fabricante puede exigir una prueba de compra, como una factura, Puedes ver e imprimir una factura de tu pedido haciendo clic en el siguiente enlace:
 
-https://www.amazon.com.mx/gp/css/summary/print.html?orderID=702-4580573-8314606
+https://www.amazon.com.mx/gp/css/summary/print.html?orderID=
 
 Si ya has contactado al fabricante y no puede ayudarte, envíanos un resumen de esa correspondencia y buscaremos otra solución.
 
